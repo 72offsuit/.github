@@ -36,6 +36,7 @@
 <tr><td width="140"><b>전략 비교</b></td><td>모델과 채점 기준을 먼저 잠그고, 처음 보는 가상 세계(가상 고객 5만 명)에서 한 번 실행했습니다. 같은 예산 상한으로 AI 전략이 기존 규칙보다 <b>+3,105만 원</b> 더 남겼습니다(95% 구간 +2,727만 ~ +3,494만 원). 정식 판정은 보류했고 <b>관찰 결과</b>로 기록했습니다</td></tr>
 <tr><td width="140"><b>이탈 예측</b></td><td>위와 별도로 한 과제 공식 시험(1회)입니다. 개발에 쓰지 않은 가상 고객 1,611명에서 이탈 예측 점수(ROC-AUC) <b>0.871</b> — 과제 기준 0.78 이상</td></tr>
 <tr><td width="140"><b>바로 돌려 보기</b></td><td><a href="https://github.com/72offsuit/AI_ROI"><code>AI_ROI</code></a> 저장소에서 명령 두 줄 — <a href="#실행-방법">실행 방법</a></td></tr>
+<tr><td width="140"><b>쇼핑몰 미리보기</b></td><td><a href="https://72offsuit.github.io/Ecommerce_Service/">72offsuit.github.io/Ecommerce_Service</a> — 설치 없이 쇼핑몰 화면만 볼 수 있습니다(상품 둘러보기 · 장바구니). 주문 · 쿠폰 · 알림 · 행동 기록은 서버로 띄운 쇼핑몰에서만 동작합니다</td></tr>
 </table>
 
 ## 프로젝트 소개
@@ -76,6 +77,10 @@
 
 모두 **가상 쇼핑몰 · 가상 고객**의 화면입니다. ① ~ ③ 은 탐색용 실행(가상 고객 2만 명)이고, ④ 만 아래 [결과](#결과) 표와 같은
 최종 평가 실행입니다. 그림 위쪽의 검은 띠는 시연 영상의 자막입니다.
+
+발표에 쓴 시연 영상(2분 14초)은 같은 화면에서 **가상 고객 5만 명** 세계를 새로 만들어 한 번 돌린 탐색용 실행입니다. 그래서 영상의
+숫자(첫 결정 — 15,172명에게 보낼 때 기존 규칙보다 +5,895만 원)는 여기 그림과도, 아래 [결과](#결과) 표와도 다릅니다. 결과 표는
+따로 잠가 둔 다른 세계에서 한 번 실행한 최종 평가입니다.
 
 <table>
 <tr>
@@ -164,8 +169,8 @@ docker compose up --build     # 끝나면 http://localhost:3001/sprint
 <table>
 <tr><th width="190">저장소</th><th>어떤 저장소인가</th><th width="80">공개</th></tr>
 <tr><td width="190"><a href="https://github.com/72offsuit/AI_ROI"><code>AI_ROI</code></a></td><td>과제 본체 — 가상 고객 시뮬레이터 · 예측 / 최적화 AI · 전략 비교 실험 · 대시보드 · 실험실</td><td width="80">공개</td></tr>
-<tr><td width="190"><code>Ecommerce_Service</code></td><td>가상 장보기 쇼핑몰 — 고객의 행동이 기록으로 남는 곳. <code>AI_ROI</code> 와는 기록 형식만 공유합니다(실시간 연결 없음)</td><td width="80">비공개</td></tr>
-<tr><td width="190"><code>Plan</code></td><td>기획 문서(요구사항 정의 · 명세) · 공통 작업 규칙 · 두 화면이 함께 쓰는 디자인 기준</td><td width="80">비공개</td></tr>
+<tr><td width="190"><a href="https://github.com/72offsuit/Ecommerce_Service"><code>Ecommerce_Service</code></a></td><td>가상 장보기 쇼핑몰 — 고객의 행동이 기록으로 남는 곳. <code>AI_ROI</code> 와는 기록 형식만 공유합니다(실시간 연결 없음). 화면만 보는 <a href="https://72offsuit.github.io/Ecommerce_Service/">미리보기</a>가 있습니다</td><td width="80">공개</td></tr>
+<tr><td width="190"><a href="https://github.com/72offsuit/Plan"><code>Plan</code></a></td><td>기획 문서(요구사항 정의 · 명세) · 공통 작업 규칙 · 두 화면이 함께 쓰는 디자인 기준</td><td width="80">공개</td></tr>
 </table>
 
 ## 팀원별 역할
@@ -179,7 +184,7 @@ docker compose up --build     # 끝나면 http://localhost:3001/sprint
 | 임성환 [@limtjdghks](https://github.com/limtjdghks) | 시뮬레이터 | 가상 고객 생성기 · 규칙 봉인 · 쇼핑몰 |
 | 한민정 [@1anminJ](https://github.com/1anminJ) | 시뮬레이터 | 가상 고객 생성기(생성 데이터 분석) · 정답 대조 채점 |
 
-**일한 방식** — 스프린트 6번, 병합한 PR 214건(세 저장소 합 · 2026-12-10 기준), 결정 기록 82건. 개발에는 AI 에이전트를 함께
+**일한 방식** — 스프린트 6번, 병합한 PR 220건(세 저장소 합 · 2026-12-10 기준), 결정 기록 82건. 개발에는 AI 에이전트를 함께
 썼습니다. 에이전트가 코드와 문서를 쓰고, **사람이 승인해야만** 반영되며, 다른 AI 가 독립으로 검수합니다.
 
 ## 한계와 다음 단계
