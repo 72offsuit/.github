@@ -159,11 +159,12 @@ docker compose up --build     # 끝나면 http://localhost:3001/sprint
 
 ## 저장소
 
-| 저장소 | 어떤 저장소인가 | 공개 |
-|---|---|---|
-| [`AI_ROI`](https://github.com/72offsuit/AI_ROI) | 과제 본체 — 가상 고객 시뮬레이터 · 예측 / 최적화 AI · 전략 비교 실험 · 대시보드 · 실험실 | 공개 |
-| `Ecommerce_Service` | 가상 장보기 쇼핑몰 — 고객의 행동이 기록으로 남는 곳. `AI_ROI` 와는 기록 형식만 공유합니다(실시간 연결 없음) | 비공개 |
-| `Plan` | 기획 문서(요구사항 정의 · 명세) · 공통 작업 규칙 · 두 화면이 함께 쓰는 디자인 기준 | 비공개 |
+<table>
+<tr><th width="190">저장소</th><th>어떤 저장소인가</th><th width="80">공개</th></tr>
+<tr><td width="190"><a href="https://github.com/72offsuit/AI_ROI"><code>AI_ROI</code></a></td><td>과제 본체 — 가상 고객 시뮬레이터 · 예측 / 최적화 AI · 전략 비교 실험 · 대시보드 · 실험실</td><td width="80">공개</td></tr>
+<tr><td width="190"><code>Ecommerce_Service</code></td><td>가상 장보기 쇼핑몰 — 고객의 행동이 기록으로 남는 곳. <code>AI_ROI</code> 와는 기록 형식만 공유합니다(실시간 연결 없음)</td><td width="80">비공개</td></tr>
+<tr><td width="190"><code>Plan</code></td><td>기획 문서(요구사항 정의 · 명세) · 공통 작업 규칙 · 두 화면이 함께 쓰는 디자인 기준</td><td width="80">비공개</td></tr>
+</table>
 
 ## 팀원별 역할
 
