@@ -148,13 +148,14 @@ docker compose up --build     # 끝나면 http://localhost:3001/sprint
 
 ## 사용 기술
 
-| 영역 | 기술 |
-|---|---|
-| 예측 · 최적화 | Python 3.12 · scikit-learn · XGBoost · LightGBM · SHAP · pandas · NumPy · PyArrow |
-| 통계 | SciPy · 고객 단위 부트스트랩 구간 · 무작위 배정 실험의 균형 점검 |
-| 대시보드 · 실험실 | Next.js 16 · React 19 · TypeScript · Tailwind CSS |
-| 쇼핑몰 | Next.js 16 · React 19 · TypeScript · SQLite |
-| 실행 · 품질 | Docker Compose · unittest · Vitest · Playwright · GitHub Actions(`AI_ROI` — PR 마다 자동 검사 4종) |
+<table>
+<tr><th width="170">영역</th><th>기술</th></tr>
+<tr><td width="170">예측 · 최적화</td><td>Python 3.12 · scikit-learn · XGBoost · LightGBM · SHAP · pandas · NumPy · PyArrow</td></tr>
+<tr><td width="170">통계</td><td>SciPy · 고객 단위 부트스트랩 구간 · 무작위 배정 실험의 균형 점검</td></tr>
+<tr><td width="170">대시보드 · 실험실</td><td>Next.js 16 · React 19 · TypeScript · Tailwind CSS</td></tr>
+<tr><td width="170">쇼핑몰</td><td>Next.js 16 · React 19 · TypeScript · SQLite</td></tr>
+<tr><td width="170">실행 · 품질</td><td>Docker Compose · unittest · Vitest · Playwright · GitHub Actions(<code>AI_ROI</code> — PR 마다 자동 검사 4종)</td></tr>
+</table>
 
 ## 저장소
 
